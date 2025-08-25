@@ -1,0 +1,82 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4EBE3;
+}
+
+.container {
+    width: 28%;
+    height: 50%;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    font-family: sans-serif;
+
+
+}
+
+.row {
+    width: 50%;
+    height: 100%;
+    background-color: white;
+}
+
+.row img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.parfum {
+    padding: 20px;
+}
+
+.parfum span {
+    color: #A6A8B4;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.parfum h1 {
+    color: #232731;
+}
+
+.parfum p {
+    color: #939395;
+    line-height: 25px;
+}
+
+.prix {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.prix h1 {
+    color: #558875;
+}
+
+.prix span {
+    text-decoration: line-through;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #3D8268;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    font-weight: bold;
+
+}
+
+button i {
+    margin-right: 10px;
+}
